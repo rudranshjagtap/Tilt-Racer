@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tilt Rush</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="speed-lines"></div>
+  <div id="place" class="panel">
+    <span id="hud-pos">1</span><span class="place-side"><span id="hud-ord">ST</span><span id="hud-of">/1</span></span>
+  </div>
+  <ol id="standings" class="hidden"></ol>
+  <div id="progress"><div id="progress-track"></div><div id="progress-fill"></div></div>
+  <div id="clock" class="panel">
+    <div id="hud-time">0:00.0</div>
+    <div class="small"><span id="hud-dist">0</span> m to finish</div>
+  </div>
+  <canvas id="minimap"></canvas>
+  <div id="dash">
+    <svg viewBox="0 0 200 200">
+      <defs><linearGradient id="gauge-paint" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#19e3ff"/><stop offset="0.6" stop-color="#ffd23a"/><stop offset="1" stop-color="#ff3b3b"/></linearGradient></defs>
+      <circle cx="100" cy="100" r="96" class="gauge-back"/>
+      <path d="M 43.4 156.6 A 80 80 0 1 1 156.6 156.6" pathLength="100" class="gauge-track"/>
+      <path id="gauge-fill" d="M 43.4 156.6 A 80 80 0 1 1 156.6 156.6" pathLength="100"/>
+      <path d="M 53 147 A 66.5 66.5 0 1 1 147 147" pathLength="120" class="gauge-ticks"/>
+    </svg>
+    <div id="hud-speed">0</div>
+    <div class="unit">KM/H</div>
+    <div class="gear">GEAR <b id="hud-gear">N</b></div>
+    <div id="condition" data-stage="0">
+      <div class="small">CAR <b id="condition-text">PERFECT</b></div>
+      <div class="bar"><div id="condition-fill"></div></div>
+    </div>
+  </div>
+  <div id="drift" class="hidden">DRIFT <span id="drift-m">0 m</span></div>
+  <div id="banner"></div>
+  <div id="hand-lost" class="hidden"><b id="hand-lost-title"></b><span id="hand-lost-tip"></span></div>
+  <div id="pedal" class="hidden"></div>
+</div>
+
+<div id="perf" class="hidden"><div id="perf-now"></div><div id="perf-worst"></div></div>
+
+<div id="menu">
+<div id="lobby">
+  <h1>TILT RUSH</h1>
+  <p class="tag">Steer with your hand. Race your friends over LAN.</p>
+  <div class="form">
+    <label>Name <input id="in-name" maxlength="16" value="Rider"></label>
+    <label>Car colour <input id="in-color" type="color" value="#e8392f"></label>
+  </div>
+  <button id="btn-start" class="primary" disabled>Start race</button>
+  <label id="loading">Loading artwork… <progress id="load-bar" max="1" value="0"></progress></label>
+  <ul id="roster"></ul>
+  <div id="net-status">Offline: solo mode. To race friends, join a server under Advanced.</div>
+  <details id="advanced">
+    <summary>Advanced <span id="advanced-now"></span></summary>
+    <div class="form">
+      <label>Controls
+        <select id="in-input">
+          <option value="hand">Webcam hand (CV)</option>
+          <option value="keyboard">Keyboard (arrows / WASD)</option>
+        </select>
+      </label>
+      <label>Race distance
+        <select id="in-distance">
+          <option value="2000">2 km sprint</option>
+          <option value="4000" selected>4 km</option>
+          <option value="8000">8 km</option>
+        </select>
+      </label>
+      <label>Traffic
+        <select id="in-traffic">
+          <option value="off">Off: just the racers</option>
+          <option value="on">On: other cars on the road</option>
+        </select>
+      </label>
+      <label>Race server <input id="in-server" placeholder="leave empty = this PC (or e.g. 192.168.1.20:3000)"></label>
+    </div>
+    <div class="buttons">
+      <button id="btn-connect">Join server</button>
+      <button id="btn-mute">Sound: on</button>
+    </div>
+  </details>
+  <details>
+    <summary>How to drive with your hand</summary>
+    <ul>
+      <li><b>One hand:</b> hold your palm up to the webcam. Tilt it left or right to steer.</li>
+      <li><b>Two hands:</b> hold an imaginary steering wheel and turn it. This starts once both whole hands are in the camera picture.</li>
+      <li><b>Open hand</b> = accelerate. <b>Fist</b> = brake. Half closed = coast.</li>
+      <li><b>Drift:</b> at speed, tilt into a bend and hold a fist (keyboard: hold Down). Tilt more to slide wider. Open your hand to straighten out.</li>
+      <li><b>Reverse:</b> keep braking after the car has stopped.</li>
+      <li>Hand out of view = the car coasts and steering re-centres.</li>
+      <li>Keyboard always works too: arrows or WASD.</li>
+      <li><b>Esc</b> pauses the race for everyone if you are the host (the player on the PC running the server); press it again to carry on. Everyone else can press it twice to leave. <b>M</b> turns the sound on or off. <b>P</b> shows how smoothly the game runs.</li>
+    </ul>
+  </details>
+</div>
+
+<div id="cam-box" class="hidden">
+  <h2 class="lobby-only">Hand check</h2>
+  <div id="cam-view">
+    <video id="cam" playsinline muted></video>
+    <canvas id="cam-overlay"></canvas>
+  </div>
+  <div id="cam-status">Starting camera…</div>
+  <div id="steer-meter"><div id="steer-needle"></div></div>
+  <div id="checks" class="lobby-only">
+    <div data-check="left">◀ Left</div><div data-check="right">Right ▶</div>
+    <div data-check="gas">Gas</div><div data-check="brake">Brake</div>
+  </div>
+  <div id="check-tip" class="lobby-only"></div>
+</div>
+</div>
+
+<div id="paused" class="hidden">
+  <h2>Paused</h2>
+  <p id="paused-text"></p>
+  <button id="btn-resume" class="primary">Carry on</button>
+  <button id="btn-leave">Leave race</button>
+</div>
+<div id="hint" class="hidden"></div>
+
+<div id="results" class="hidden">
+  <h2>Results</h2>
+  <table>
+    <thead><tr><th></th><th>Racer</th><th>Time</th><th>Top speed</th><th>Best drift</th></tr></thead>
+    <tbody id="results-list"></tbody>
+  </table>
+  <div class="buttons">
+    <button id="btn-rematch" class="primary">Rematch</button>
+    <button id="btn-back">Back to lobby</button>
+  </div>
+  <p id="rematch-note" class="small"></p>
+</div>
+
+<script type="importmap">{ "imports": { "three": "/vendor/three/build/three.module.js", "three/addons/": "/vendor/three/examples/jsm/" } }</script>
+<script type="module" src="main.js"></script>
+</body>
+</html>

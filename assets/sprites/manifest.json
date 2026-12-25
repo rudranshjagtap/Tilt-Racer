@@ -1,0 +1,585 @@
+{
+ "car_red_L2.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_red_L1.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_red_C.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_red_R1.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_red_R2.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_blue_L2.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_blue_L1.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_blue_C.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_blue_R1.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_blue_R2.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_L2.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_L1.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_C.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_R1.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_R2.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_green_L2.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_green_L1.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_green_C.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_green_R1.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_green_R2.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_white_L2.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_white_L1.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_white_C.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_white_R1.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_white_R2.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_purple_L2.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_purple_L1.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_purple_C.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_purple_R1.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "car_purple_R2.png": {
+  "width": 512,
+  "height": 280,
+  "anchor": "bottom-center"
+ },
+ "traffic_hatchback_teal.png": {
+  "width": 512,
+  "height": 486,
+  "anchor": "bottom-center"
+ },
+ "traffic_hatchback_orange.png": {
+  "width": 512,
+  "height": 486,
+  "anchor": "bottom-center"
+ },
+ "traffic_hatchback_silver.png": {
+  "width": 512,
+  "height": 486,
+  "anchor": "bottom-center"
+ },
+ "traffic_van_white.png": {
+  "width": 512,
+  "height": 596,
+  "anchor": "bottom-center"
+ },
+ "traffic_van_yellow.png": {
+  "width": 512,
+  "height": 596,
+  "anchor": "bottom-center"
+ },
+ "traffic_van_blue.png": {
+  "width": 512,
+  "height": 596,
+  "anchor": "bottom-center"
+ },
+ "scenery_tree.png": {
+  "width": 401,
+  "height": 510,
+  "anchor": "bottom-center"
+ },
+ "scenery_pine.png": {
+  "width": 302,
+  "height": 507,
+  "anchor": "bottom-center"
+ },
+ "scenery_bush.png": {
+  "width": 510,
+  "height": 273,
+  "anchor": "bottom-center"
+ },
+ "scenery_rock.png": {
+  "width": 510,
+  "height": 337,
+  "anchor": "bottom-center"
+ },
+ "scenery_cactus.png": {
+  "width": 297,
+  "height": 508,
+  "anchor": "bottom-center"
+ },
+ "scenery_street_lamp.png": {
+  "width": 210,
+  "height": 504,
+  "anchor": "bottom-center"
+ },
+ "scenery_guard_rail.png": {
+  "width": 510,
+  "height": 106,
+  "anchor": "bottom-center"
+ },
+ "scenery_road_sign.png": {
+  "width": 443,
+  "height": 510,
+  "anchor": "bottom-center"
+ },
+ "scenery_billboard.png": {
+  "width": 510,
+  "height": 467,
+  "anchor": "bottom-center"
+ },
+ "scenery_building.png": {
+  "width": 510,
+  "height": 310,
+  "anchor": "bottom-center"
+ },
+ "scenery_finish_gantry.png": {
+  "width": 510,
+  "height": 221,
+  "anchor": "bottom-center"
+ },
+ "tex_asphalt.png": {
+  "width": 512,
+  "height": 512
+ },
+ "tex_grass.png": {
+  "width": 512,
+  "height": 512
+ },
+ "tex_sand.png": {
+  "width": 512,
+  "height": 512
+ },
+ "tex_snow.png": {
+  "width": 512,
+  "height": 512
+ },
+ "bg_valley_far.png": {
+  "width": 2048,
+  "height": 512
+ },
+ "bg_valley_near.png": {
+  "width": 2048,
+  "height": 512
+ },
+ "bg_snow_far.png": {
+  "width": 2048,
+  "height": 512
+ },
+ "bg_snow_near.png": {
+  "width": 2048,
+  "height": 512
+ },
+ "bg_desert_far.png": {
+  "width": 2048,
+  "height": 512
+ },
+ "bg_desert_near.png": {
+  "width": 2048,
+  "height": 512
+ },
+ "bg_dusk_far.png": {
+  "width": 2048,
+  "height": 512
+ },
+ "bg_dusk_near.png": {
+  "width": 2048,
+  "height": 512
+ },
+ "car_red_L2_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_red_L2_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_red_L1_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_red_L1_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_red_C_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_red_C_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_red_R1_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_red_R1_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_red_R2_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_red_R2_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_blue_L2_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_blue_L2_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_blue_L1_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_blue_L1_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_blue_C_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_blue_C_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_blue_R1_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_blue_R1_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_blue_R2_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_blue_R2_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_L2_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_L2_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_L1_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_L1_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_C_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_C_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_R1_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_R1_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_R2_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_yellow_R2_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_green_L2_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_green_L2_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_green_L1_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_green_L1_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_green_C_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_green_C_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_green_R1_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_green_R1_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_green_R2_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_green_R2_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_white_L2_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_white_L2_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_white_L1_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_white_L1_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_white_C_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_white_C_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_white_R1_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_white_R1_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_white_R2_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_white_R2_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_purple_L2_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_purple_L2_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_purple_L1_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_purple_L1_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_purple_C_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_purple_C_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_purple_R1_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_purple_R1_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_purple_R2_d1.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ },
+ "car_purple_R2_d2.png": {
+  "width": 512,
+  "height": 279,
+  "anchor": "bottom-center"
+ }
+}

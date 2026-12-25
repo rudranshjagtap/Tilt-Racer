@@ -1,0 +1,16 @@
+{
+  "name": "tilt-rush",
+  "version": "1.0.0",
+  "description": "Hand-controlled pseudo-3D LAN racing game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@mediapipe/tasks-vision": "0.10.14",
+    "selfsigned": "^5.5.0",
+    "three": "^0.188.0",
+    "ws": "^8.23.3"
+  }
+}

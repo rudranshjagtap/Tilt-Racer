@@ -1,0 +1,5 @@
+node_modules/
+.cert/
+backup-*/
+public/backup/
+__pycache__/
